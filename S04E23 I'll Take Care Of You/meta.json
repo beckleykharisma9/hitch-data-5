@@ -1,0 +1,20 @@
+{
+  "title": "S04E23 I'll Take Care Of You",
+  "description": "",
+  "tags": [],
+  "sourceFile": "S04E23 I'll Take Care Of You.avi",
+  "segmentTime": 10,
+  "subtitles": [
+    {
+      "id": "default",
+      "lang": "und",
+      "label": "Default",
+      "file": "subs/default.vtt",
+      "sourceFile": "S04E23 I'll Take Care Of You.srt",
+      "cues": 408,
+      "default": true
+    }
+  ],
+  "posterSource": "ffmpeg-fallback",
+  "createdAt": "2026-12-21T16:57:53Z"
+}
