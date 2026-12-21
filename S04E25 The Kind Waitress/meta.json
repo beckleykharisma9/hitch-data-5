@@ -1,0 +1,20 @@
+{
+  "title": "S04E25 The Kind Waitress",
+  "description": "",
+  "tags": [],
+  "sourceFile": "S04E25 The Kind Waitress.avi",
+  "segmentTime": 10,
+  "subtitles": [
+    {
+      "id": "default",
+      "lang": "und",
+      "label": "Default",
+      "file": "subs/default.vtt",
+      "sourceFile": "S04E25 The Kind Waitress.srt",
+      "cues": 377,
+      "default": true
+    }
+  ],
+  "posterSource": "ffmpeg-fallback",
+  "createdAt": "2026-12-21T17:03:07Z"
+}
