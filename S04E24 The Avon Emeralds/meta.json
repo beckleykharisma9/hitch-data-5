@@ -1,0 +1,20 @@
+{
+  "title": "S04E24 The Avon Emeralds",
+  "description": "",
+  "tags": [],
+  "sourceFile": "S04E24 The Avon Emeralds.avi",
+  "segmentTime": 10,
+  "subtitles": [
+    {
+      "id": "default",
+      "lang": "und",
+      "label": "Default",
+      "file": "subs/default.vtt",
+      "sourceFile": "S04E24 The Avon Emeralds.srt",
+      "cues": 412,
+      "default": true
+    }
+  ],
+  "posterSource": "ffmpeg-fallback",
+  "createdAt": "2026-12-21T17:00:30Z"
+}
