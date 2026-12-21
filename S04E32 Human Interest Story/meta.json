@@ -1,0 +1,20 @@
+{
+  "title": "S04E32 Human Interest Story",
+  "description": "",
+  "tags": [],
+  "sourceFile": "S04E32 Human Interest Story.avi",
+  "segmentTime": 10,
+  "subtitles": [
+    {
+      "id": "default",
+      "lang": "und",
+      "label": "Default",
+      "file": "subs/default.vtt",
+      "sourceFile": "S04E32 Human Interest Story.srt",
+      "cues": 429,
+      "default": true
+    }
+  ],
+  "posterSource": "ffmpeg-fallback",
+  "createdAt": "2026-12-21T17:20:45Z"
+}
