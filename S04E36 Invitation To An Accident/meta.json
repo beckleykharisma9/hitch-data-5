@@ -1,0 +1,20 @@
+{
+  "title": "S04E36 Invitation To An Accident",
+  "description": "",
+  "tags": [],
+  "sourceFile": "S04E36 Invitation To An Accident.avi",
+  "segmentTime": 10,
+  "subtitles": [
+    {
+      "id": "default",
+      "lang": "und",
+      "label": "Default",
+      "file": "subs/default.vtt",
+      "sourceFile": "S04E36 Invitation To An Accident.srt",
+      "cues": 393,
+      "default": true
+    }
+  ],
+  "posterSource": "ffmpeg-fallback",
+  "createdAt": "2026-12-21T17:31:18Z"
+}
