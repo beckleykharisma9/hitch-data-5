@@ -1,0 +1,20 @@
+{
+  "title": "S04E20 The Diamond Necklace",
+  "description": "",
+  "tags": [],
+  "sourceFile": "S04E20 The Diamond Necklace.avi",
+  "segmentTime": 10,
+  "subtitles": [
+    {
+      "id": "default",
+      "lang": "und",
+      "label": "Default",
+      "file": "subs/default.vtt",
+      "sourceFile": "S04E20 The Diamond Necklace.srt",
+      "cues": 417,
+      "default": true
+    }
+  ],
+  "posterSource": "ffmpeg-fallback",
+  "createdAt": "2026-12-21T16:50:24Z"
+}
