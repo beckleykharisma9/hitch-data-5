@@ -1,0 +1,20 @@
+{
+  "title": "S04E34 A True Account",
+  "description": "",
+  "tags": [],
+  "sourceFile": "S04E34 A True Account.avi",
+  "segmentTime": 10,
+  "subtitles": [
+    {
+      "id": "default",
+      "lang": "und",
+      "label": "Default",
+      "file": "subs/default.vtt",
+      "sourceFile": "S04E34 A True Account.srt",
+      "cues": 374,
+      "default": true
+    }
+  ],
+  "posterSource": "ffmpeg-fallback",
+  "createdAt": "2026-12-21T17:25:56Z"
+}
