@@ -1,0 +1,20 @@
+{
+  "title": "S04E30 A Night With The Boys",
+  "description": "",
+  "tags": [],
+  "sourceFile": "S04E30 A Night With The Boys.avi",
+  "segmentTime": 10,
+  "subtitles": [
+    {
+      "id": "default",
+      "lang": "und",
+      "label": "Default",
+      "file": "subs/default.vtt",
+      "sourceFile": "S04E30 A Night With The Boys.srt",
+      "cues": 347,
+      "default": true
+    }
+  ],
+  "posterSource": "ffmpeg-fallback",
+  "createdAt": "2026-12-21T17:15:46Z"
+}
